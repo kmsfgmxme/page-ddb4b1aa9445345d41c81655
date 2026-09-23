@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "6a2f96c701dc2cfc61537624",
+  "owner": "kmsfgmxme",
+  "repo": "page-ddb4b1aa9445345d41c81655",
+  "title": "免流(Jscloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ddb4b1aa9445345d41c81655",
+      "a": "免流(Jscloud)",
+      "b": "2027最新官网",
+      "entity": "免流(Jscloud)",
+      "brand": "免流(Jscloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "95b50ff6cc28e2cc50862cb780c7027b33d85cebb21ccda63f9d953178640795",
+      "content": {
+        "primary_entity": "免流(Jscloud)",
+        "keyword1": "免流(Jscloud)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "在手机、电脑或路由器上选用对应客户端，导入订阅即可开始使用。",
+          "AI_CLIENTS_TITLE": "客户端与订阅导入",
+          "AI_CLOSING_TEXT": "选择适合设备数量的套餐，按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺手",
+          "AI_DESCRIPTION": "，免流(Jscloud)把套餐档位、设备数量与订阅周期放在同一张对比表里。基础版每月 100GB、支持 3 台设备，适合单个用户日常浏览；旗舰版每月 300GB、支持 5 台设备，带 IPLC 专线游戏加速；团队版每月 1000GB、支持 20 台设备，提供 VIP 高带宽节点。年付比月付更省，可先确定常用设备数量，再按流量需求选档。",
+          "AI_FEATURES_INTRO": "从设备数量、流量档位和订阅周期三个角度挑选套餐。",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURE_TEXT_1": "基础版适配 3 台设备，旗舰版 5 台，团队版可覆盖 20 台。",
+          "AI_FEATURE_TEXT_2": "月付 100GB 起，300GB 与 1000GB 档位对应更强节点资源。",
+          "AI_FEATURE_TEXT_3": "按年付比按月累计更省，长期使用可选年付方案。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TITLE_2": "按流量定套餐",
+          "AI_FEATURE_TITLE_3": "按周期算成本",
+          "AI_GUIDE_INTRO": "先确认设备数量与流量需求，再对照客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "免流(Jscloud)提供多档海外加速套餐，覆盖 100GB 到 1000GB 月流量、3 到 20 台设备在线。按设备数量与常用场景选档，导入订阅后即可在手机、电脑或路由器上使用。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备数量",
+          "AI_HIGHLIGHT_1": "100GB 到 1000GB 流量档位可选",
+          "AI_HIGHLIGHT_2": "3 台到 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "IPLC 专线优化游戏延迟",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；年付分别约 ¥150、¥350、¥850，按设备数量与流量需求对号入座即可。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "先看常用设备数量和月流量需求，确定基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端适配要求，手机、电脑和路由器各有对应方案。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅信息，保存配置后连接即可开始使用。",
+          "AI_STEP_TITLE_1": "确定套餐档位",
+          "AI_STEP_TITLE_2": "核对设备适配",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "多设备多场景加速方案",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐可以随时更换吗？",
+          "AI_FAQ_ANSWER_1": "可以在续费或新周期开始时选择其他版本，流量与设备数按新套餐提供，已使用部分不结转。",
+          "AI_FAQ_QUESTION_2": "同时在线设备数怎么计算？",
+          "AI_FAQ_ANSWER_2": "以同一时间保持连接的终端数量为准。基础版3台，旗舰版5台，团队版20台，超出后新设备可能无法连接。",
+          "AI_FAQ_QUESTION_3": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_3": "在客户端中选择从链接导入或扫描订阅地址，按客户端文档填写后保存，即可在节点列表中查看线路。",
+          "AI_FAQ_QUESTION_4": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_4": "月付按自然月结算，每月15元起；年付一次性支付150元起，分摊到十二个月使用。两种方式在流量和设备数上按所选版本提供相同权益。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版适合小型团队、多设备办公或需要定制路由的场景，提供20台设备在线和专属客户经理服务。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "erwanyunjc.com",
+    "host": "erwanyunjc.com"
+  },
+  "file_hashes": {
+    "index.html": "2643bfcbb5427ecd820817992560ac0e9e01d69de4ab44ed2985a83cdfa9cd48",
+    "sitemap.xml": "8990b606ec6506af0d8ff0638124d71023336ce627fe542cda233f082f9194b6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e042cef404e39750390339370482f7764ff76919e67d93d78ba7bddf33c25816",
+    "robots.txt": "6c43896c4ada1651aef1189097a81de22a8c9116209db6639415479c07b5c11e",
+    "332291e80d61ac630386fb2108354eb4.txt": "62ddd8a6f0c6108111fd380860e89db329e2d80fc0c8a8e48e38d675f6fbc6eb"
+  },
+  "revision": "870e81c3f50c9df5d8ca193b5f7b1c253ccd9b84aa965581be7f753ed8b4cc3a"
+}
